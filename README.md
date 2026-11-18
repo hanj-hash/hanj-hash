@@ -12,4 +12,4 @@ MCA student with a growing interest in full-stack development and machine learni
 - **Database:** PostgreSQL
 
 ## 📫 Reach Me
-- Email: hans04johnson@gmail.com
+- Email: hannah.johnson.career@gmail.com
